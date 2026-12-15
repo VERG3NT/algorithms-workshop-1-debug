@@ -22,7 +22,7 @@ console.log(`Привет, ${userName}! Подводим итоги сессии
 console.log(`Первая буква имени: ${userName[1]}`)
 
 // 3. Список выполненных заданий
-for (let i = 1; i < doneTasks; i++) {
+for (let i = 1; i <= doneTasks; i++) {
   console.log(`Задание ${i} — выполнено`)
 }
 
